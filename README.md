@@ -13,5 +13,7 @@ Computer Science Students at Modern Academy
 
 ---
 
+
+
 ## About the Project
 This project was created as part of an academic coursework in mobile application development, focusing on building a real-world fitness tracking system using modern mobile and backend technologies.
